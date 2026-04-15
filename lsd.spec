@@ -1,6 +1,6 @@
 Name:           lsd
 Version:        1.2.0
-Release:        3%{?dist}
+Release:        4%{?dist}
 Summary:        The next gen ls command
 
 License:        MIT
@@ -20,6 +20,7 @@ This project is a rewrite of GNU ls with lots of added features like colors, ico
 %setup -q
 
 %build
+export RUSTFLAGS="-C link-arg=-fuse-ld=bfd"
 cargo build --release
 
 %install
