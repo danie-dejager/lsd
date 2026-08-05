@@ -1,6 +1,6 @@
 Name:           lsd
 Version:        1.2.0
-Release:        4%{?dist}
+Release:        5%{?dist}
 Summary:        The next gen ls command
 
 License:        MIT
